@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Staatliches&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="./assets/css/reset.css"/>
+    <link rel="stylesheet" href="./assets/css/styles.css"/>
+    <script src="./main.js" defer></script>
+    <title>Ejercicio 38</title>
+</head>
+<body>
+    <div class="layout">
+        <div class="layout__audios">
+            <audio src="./assets/audio/bomberman.mp3" class="audios__item" id="bomberman"></audio>
+            <audio src="./assets/audio/clash-royale.mp3" class="audios__item" id="clashRoyale"></audio>
+            <audio src="./assets/audio/mario-kart.mp3" class="audios__item" id="marioKart"></audio>
+            <audio src="./assets/audio/marioBros.mp3" class="audios__item" id="marioBros"></audio>
+            <audio src="./assets/audio/mortal-kombat.mp3" class="audios__item" id="mortalKombat"></audio>
+            <audio src="./assets/audio/san-andreas.mp3" class="audios__item" id="sanAndrea"></audio>
+        </div>
+
+        <h1 class="layout__title">Sonidos de videojuegos</h1>
+
+        <section class="layout__sounds">
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/mario-kart.png" alt="Imagen de mario kart" class="sounds__img">
+                </div>
+                <button class="sounds__btn" data-audio="marioKart">Reproducir</button>
+            </article>
+
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/bomberman.png" alt="bomberman" class="sounds__img">
+                </div>
+                <button class="sounds__btn" data-audio="bomberman">Reproducir</button>
+            </article>
+
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/clash-royale.png" alt="Imagen de mario kart" class="clash royale">
+                </div>
+                <button class="sounds__btn" data-audio="clashRoyale">Reproducir</button>
+            </article>
+
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/mario.png" alt="Imagen de mario" class="sounds__img">
+                </div>
+                <button class="sounds__btn" data-audio="marioBros">Reproducir</button>
+            </article>
+
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/mortal-kombat.png" alt="Imagen de mortal kombat" class="sounds__img">
+                </div>
+                <button class="sounds__btn" data-audio="mortalKombat">Reproducir</button>
+            </article>
+
+            <article class="sounds__item">
+                <div class="sounds__container-img">
+                    <img src="./assets/img/san-andreas.png" alt="Imagen de san adreas" class="sounds__img">
+                </div>
+                <button class="sounds__btn" data-audio="sanAndrea">Reproducir</button>
+            </article>
+        </section>
+    </div>
+</body>
+</html>
